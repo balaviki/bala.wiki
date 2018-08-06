@@ -1,4 +1,4 @@
-<html>
+![](http://reliableinstitute.edu.in/images/page-header/placement.jpg)<html>
 <head>
 <title>PLACEMENT TRAINING</TITLE>
 <style>
